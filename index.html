@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0F1B2D">
+<title>NINE COMPANY — 공식 링크허브 · 디지털 상품 카탈로그</title>
+<meta name="description" content="NINE COMPANY 공식 링크허브 — 1인 사장님 자동화·크리에이터 키트 디지털 상품 24종(크몽 19종 · Gumroad·Etsy·Amazon KDP 5종)을 한곳에 정리한 공식 카탈로그.">
+<meta property="og:title" content="NINE COMPANY — 공식 링크허브 · 디지털 상품 카탈로그">
+<meta property="og:description" content="엑셀 자동계산부터 쇼츠 대본, 2027 플래너까지 — NINE COMPANY의 완성된 디지털 상품 24종.">
+<meta property="og:type" content="website">
+<style>
+/* ---------- Local fonts (self-hosted · no external requests) ---------- */
+@font-face{font-family:"Playfair Display";src:url("assets/fonts/playfair-display-latin.woff2") format("woff2");font-weight:400 900;font-style:normal;font-display:swap;}
+@font-face{font-family:"Inter";src:url("assets/fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap;}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/pretendard-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/pretendard-500.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap;}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/pretendard-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap;}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/pretendard-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/pretendard-800.woff2") format("woff2");font-weight:800;font-style:normal;font-display:swap;}
+
+/* ---------- Tokens ---------- */
+:root{
+  --navy-900:#0A1322;
+  --navy-800:#0F1B2D;
+  --navy-700:#14233A;
+  --navy-600:#1B2F4D;
+  --gold:#D4AF37;
+  --gold-soft:#E9D18A;
+  --gold-dim:rgba(212,175,55,.35);
+  --cream:#F6F1E7;
+  --muted:#A9B6C9;
+  --muted-2:#7F8EA4;
+  --line:rgba(255,255,255,.09);
+  --line-gold:rgba(212,175,55,.24);
+  --radius:18px;
+  --maxw:1180px;
+  --header-h:64px;
+  --font-sans:"Inter","Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+  --font-serif:"Playfair Display",Georgia,"Times New Roman",serif;
+}
+
+/* ---------- Base ---------- */
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  background:radial-gradient(1200px 520px at 100% 0%,rgba(212,175,55,.055),transparent 60%),var(--navy-800);
+  color:var(--cream);
+  font-family:var(--font-sans);
+  font-size:15px;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{max-width:100%;}
+a{color:inherit;}
+button{font:inherit;}
+h1,h2,h3,p,ul,dl,dd,dt{margin:0;}
+ul{padding:0;}
+[hidden]{display:none !important;}
+html[data-lang="ko"] .lang-en{display:none !important;}
+html[data-lang="en"] .lang-ko{display:none !important;}
+.lang-view[hidden]{display:none !important;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:var(--gold);color:var(--navy-900);padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none;transition:top .15s ease;}
+.skip-link:focus{top:10px;}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
+
+/* ---------- Header ---------- */
+.site-header{position:sticky;top:0;z-index:50;height:var(--header-h);background:rgba(10,19,34,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line-gold);}
+.header-inner{max-width:var(--maxw);height:100%;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--cream);min-width:0;}
+.brand-mark{flex:0 0 auto;width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:9px;background:rgba(212,175,55,.09);color:var(--gold);font-family:var(--font-serif);font-weight:700;font-size:19px;line-height:1;}
+.brand-text{display:flex;flex-direction:column;min-width:0;}
+.brand-name{font-family:var(--font-serif);font-weight:700;font-size:15.5px;letter-spacing:.17em;line-height:1.1;white-space:nowrap;}
+.brand-sub{font-size:10.5px;font-weight:600;letter-spacing:.08em;color:var(--muted-2);margin-top:3px;white-space:nowrap;}
+.lang-toggle{flex:0 0 auto;display:inline-flex;align-items:center;padding:3px;border:1px solid var(--line-gold);border-radius:999px;background:rgba(255,255,255,.03);}
+.lang-btn{appearance:none;border:0;background:transparent;color:var(--muted);font-family:var(--font-sans);font-size:12px;font-weight:700;letter-spacing:.09em;line-height:1;padding:0 14px;height:34px;min-width:52px;border-radius:999px;cursor:pointer;transition:background .15s ease,color .15s ease;}
+.lang-btn:hover{color:var(--cream);}
+.lang-btn[aria-pressed="true"]{background:var(--gold);color:var(--navy-900);}
+.lang-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px;}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(900px 420px at 86% -12%,rgba(212,175,55,.17),transparent 62%),
+  radial-gradient(720px 420px at -5% 112%,rgba(38,84,158,.25),transparent 66%),
+  linear-gradient(180deg,#0B1628 0%,#0F1B2D 100%);}
+.hero::after{content:"";position:absolute;right:-200px;top:-320px;width:680px;height:680px;border-radius:50%;border:1px solid rgba(212,175,55,.16);box-shadow:0 0 0 64px rgba(212,175,55,.035),0 0 0 150px rgba(212,175,55,.025);pointer-events:none;}
+.hero-inner{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:68px 24px 54px;}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:11.5px;font-weight:700;letter-spacing:.19em;color:var(--gold);text-transform:uppercase;}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--gold);}
+.hero-title{margin:18px 0 18px;font-size:clamp(34px,5.2vw,60px);line-height:1.14;letter-spacing:-.03em;font-weight:800;color:var(--cream);word-break:keep-all;}
+.hero-title em{font-style:normal;color:var(--gold);}
+.hero-title--serif{font-family:var(--font-serif);font-weight:600;letter-spacing:-.012em;line-height:1.08;}
+.hero-lead{max-width:680px;color:var(--muted);font-size:clamp(15px,1.55vw,17px);line-height:1.75;word-break:keep-all;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 0;}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;max-width:860px;margin:40px 0 0;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.hero-stats>div{background:#0D192B;padding:16px 20px;min-width:0;}
+.hero-stats dt{font-size:11px;font-weight:700;letter-spacing:.09em;color:var(--muted-2);text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.hero-stats dd{margin-top:7px;font-family:var(--font-serif);font-size:29px;font-weight:700;line-height:1;color:var(--cream);white-space:nowrap;}
+.hero-stats dd small{margin-left:4px;font-family:var(--font-sans);font-size:11.5px;font-weight:600;color:var(--gold-soft);letter-spacing:0;}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-family:var(--font-sans);font-size:14.5px;font-weight:700;letter-spacing:-.01em;line-height:1;text-decoration:none;cursor:pointer;transition:transform .15s ease,background .15s ease,border-color .15s ease,box-shadow .15s ease;}
+.btn-gold{background:linear-gradient(180deg,#E6C55E,#C9A233);color:var(--navy-900);box-shadow:0 8px 24px rgba(212,175,55,.22);}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(212,175,55,.3);}
+.btn-ghost{background:rgba(255,255,255,.03);color:var(--cream);border-color:var(--line-gold);}
+.btn-ghost:hover{border-color:var(--gold);background:rgba(212,175,55,.08);}
+.btn .arrow{font-size:13px;line-height:1;}
+
+/* ---------- Section nav (sticky chips) ---------- */
+.section-nav{position:sticky;top:var(--header-h);z-index:40;background:rgba(10,19,34,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
+.section-nav-inner{max-width:var(--maxw);margin:0 auto;padding:10px 24px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
+.section-nav-inner::-webkit-scrollbar{display:none;}
+.section-nav a{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border:1px solid var(--line-gold);border-radius:999px;background:rgba(255,255,255,.02);color:var(--cream);font-size:12.5px;font-weight:600;text-decoration:none;white-space:nowrap;transition:border-color .15s ease,background .15s ease;}
+.section-nav a:hover{border-color:var(--gold);background:rgba(212,175,55,.08);}
+.section-nav a b{font-family:var(--font-serif);font-size:13px;font-weight:700;color:var(--gold-soft);}
+
+/* ---------- Catalog sections ---------- */
+.catalog-section{max-width:var(--maxw);margin:0 auto;padding:56px 24px 6px;scroll-margin-top:calc(var(--header-h) + 62px);}
+.section-kicker{display:flex;align-items:center;gap:10px;font-size:11.5px;font-weight:700;letter-spacing:.16em;color:var(--gold);text-transform:uppercase;}
+.section-kicker span{font-family:var(--font-serif);font-size:12.5px;letter-spacing:.04em;padding:2px 7px;border:1px solid var(--line-gold);border-radius:6px;color:var(--gold-soft);}
+.section-title-row{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px;margin-top:10px;}
+.section-title-row h2{font-size:clamp(24px,3vw,34px);font-weight:800;line-height:1.25;letter-spacing:-.025em;color:var(--cream);word-break:keep-all;}
+.section-title-row h2 em{font-style:normal;color:var(--gold);}
+.section-desc{max-width:800px;margin:12px 0 26px;color:var(--muted);font-size:14.5px;line-height:1.72;word-break:keep-all;}
+.section-desc strong{color:var(--cream);font-weight:600;}
+.status-pill{display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border-radius:999px;border:1px solid rgba(212,175,55,.45);background:rgba(212,175,55,.1);color:var(--gold-soft);font-size:12px;font-weight:700;line-height:1.3;white-space:nowrap;}
+.status-pill i{flex:0 0 auto;width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 0 3px rgba(212,175,55,.16);}
+.status-pill.is-blue{color:#BBD4FF;border-color:rgba(130,172,255,.4);background:rgba(130,172,255,.1);}
+.status-pill.is-blue i{box-shadow:0 0 0 3px rgba(130,172,255,.14);}
+.status-pill.is-muted{color:#B9C4D4;border-color:rgba(255,255,255,.17);background:rgba(255,255,255,.04);}
+.status-pill.is-muted i{box-shadow:0 0 0 3px rgba(255,255,255,.07);}
+
+/* ---------- Grid & cards ---------- */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch;}
+.card{position:relative;display:flex;flex-direction:column;min-width:0;background:linear-gradient(180deg,rgba(27,47,77,.72) 0%,rgba(17,30,51,.92) 100%);border:1px solid rgba(212,175,55,.16);border-radius:var(--radius);overflow:hidden;color:inherit;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.18);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;}
+a.card:hover,a.card:focus-visible{transform:translateY(-3px);border-color:rgba(212,175,55,.6);box-shadow:0 18px 40px rgba(0,0,0,.34);}
+a.card:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
+.card-media{aspect-ratio:4 / 3;background:#0A1424;display:flex;align-items:center;justify-content:center;overflow:hidden;border-bottom:1px solid var(--line);}
+.card-media img{display:block;width:100%;height:100%;object-fit:contain;}
+.card-body{display:flex;flex-direction:column;flex:1;padding:18px 20px 18px;}
+.card-tags{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;}
+.card-id{font-size:11.5px;font-weight:600;letter-spacing:.02em;color:var(--muted-2);white-space:nowrap;}
+.card-title{margin:0 0 8px;font-size:17px;font-weight:700;line-height:1.42;letter-spacing:-.018em;color:var(--cream);word-break:keep-all;overflow-wrap:anywhere;}
+.card-desc{margin:0 0 12px;color:var(--muted);font-size:13.5px;line-height:1.66;word-break:keep-all;}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;}
+.chips li{padding:4px 8px;border:1px solid rgba(255,255,255,.1);border-radius:6px;background:rgba(255,255,255,.03);color:#C9D4E4;font-size:11.5px;font-weight:600;line-height:1.3;white-space:nowrap;}
+.card-note{margin:-4px 0 12px;color:var(--muted-2);font-size:11.5px;line-height:1.55;}
+.card-foot{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);display:flex;align-items:flex-end;justify-content:space-between;gap:10px;}
+.price{display:flex;flex-direction:column;align-items:flex-start;white-space:nowrap;}
+.price-label{font-size:10.5px;font-weight:700;letter-spacing:.11em;color:var(--muted-2);text-transform:uppercase;line-height:1.2;margin-bottom:5px;}
+.price-main{font-family:var(--font-serif);font-size:21px;font-weight:700;line-height:1;color:var(--gold-soft);}
+.price-main small{margin-left:4px;font-family:var(--font-sans);font-size:11.5px;font-weight:600;color:var(--muted-2);letter-spacing:0;}
+.card-cta{display:inline-flex;align-items:center;gap:5px;flex:0 0 auto;padding-bottom:3px;border-bottom:1px solid rgba(212,175,55,.35);color:var(--gold);font-size:12.5px;font-weight:700;line-height:1.2;white-space:nowrap;}
+a.card:hover .card-cta{color:var(--gold-soft);border-bottom-color:var(--gold);}
+.card-cta-off{color:var(--muted-2);border-bottom-color:transparent;font-weight:600;}
+
+/* Featured wide card (2027 fortune workbook) */
+.card-featured{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);}
+.card-featured .card-media{aspect-ratio:auto;height:100%;min-height:280px;border-bottom:0;border-right:1px solid var(--line);}
+.card-featured .card-body{padding:30px 32px;}
+.card-featured .card-title{font-size:23px;line-height:1.36;}
+.card-featured .card-desc{font-size:14.5px;line-height:1.72;}
+
+/* ---------- Global preview list (KR view) ---------- */
+.global-list{display:grid;gap:10px;margin-bottom:22px;}
+.global-row{display:grid;grid-template-columns:112px minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025);}
+.g-platform{font-family:var(--font-serif);font-size:16.5px;font-weight:700;color:var(--gold-soft);line-height:1.2;}
+.g-main strong{display:block;color:var(--cream);font-size:14.5px;font-weight:700;line-height:1.4;}
+.g-main span{display:block;margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55;}
+.g-status{justify-self:end;padding:5px 10px;border:1px solid rgba(212,175,55,.4);border-radius:999px;background:rgba(212,175,55,.08);color:var(--gold-soft);font-size:12px;font-weight:700;white-space:nowrap;}
+.sec-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:22px;}
+
+/* ---------- Footer ---------- */
+.site-footer{margin-top:72px;border-top:1px solid var(--line-gold);background:#0A1322;}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:40px 24px 48px;}
+.footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:24px;}
+.footer-brand strong{display:block;font-family:var(--font-serif);font-size:15px;font-weight:700;letter-spacing:.16em;color:var(--cream);line-height:1.2;}
+.footer-brand p{margin-top:3px;font-size:12px;color:var(--muted-2);}
+.footer-notice h2{margin:0 0 12px;font-size:12px;font-weight:700;letter-spacing:.13em;color:var(--gold);text-transform:uppercase;}
+.footer-notice ul{list-style:none;display:grid;gap:8px;margin:0 0 18px;}
+.footer-notice li{position:relative;padding-left:14px;color:var(--muted);font-size:12.5px;line-height:1.68;word-break:keep-all;}
+.footer-notice li::before{content:"";position:absolute;left:0;top:8px;width:4px;height:4px;border-radius:50%;background:var(--gold);}
+.footer-notice strong{color:var(--cream);font-weight:600;}
+.footer-copy{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted-2);font-size:12px;}
+.footer-copy a{color:var(--gold-soft);text-decoration:none;border-bottom:1px solid rgba(212,175,55,.3);}
+.footer-copy a:hover{border-bottom-color:var(--gold);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1023px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+  .card-featured{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);}
+  .card-featured .card-body{padding:24px;}
+}
+@media (max-width:820px){
+  .card-featured{grid-template-columns:1fr;}
+  .card-featured .card-media{aspect-ratio:4 / 3;height:auto;min-height:0;border-right:0;border-bottom:1px solid var(--line);}
+  .card-featured .card-body{padding:20px;}
+  .card-featured .card-title{font-size:19px;}
+}
+@media (max-width:639px){
+  :root{--header-h:60px;}
+  .header-inner{padding:0 16px;}
+  .brand-sub{display:none;}
+  .lang-btn{height:32px;min-width:48px;padding:0 12px;}
+  .hero-inner{padding:44px 16px 36px;}
+  .hero-title{letter-spacing:-.028em;}
+  .hero-lead{font-size:14.5px;line-height:1.7;}
+  .hero-actions{gap:8px;margin-top:24px;}
+  .hero-actions .btn{flex:1 1 auto;min-height:46px;padding:0 16px;font-size:13.5px;}
+  .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:28px;}
+  .hero-stats>div{padding:12px 14px;}
+  .hero-stats dt{font-size:10px;letter-spacing:.06em;}
+  .hero-stats dd{font-size:23px;margin-top:5px;}
+  .section-nav-inner{padding:8px 16px;}
+  .catalog-section{padding:40px 16px 4px;}
+  .section-desc{font-size:13.5px;margin-bottom:20px;}
+  .grid{grid-template-columns:1fr;gap:14px;}
+  .card-body{padding:16px 16px 16px;}
+  .card-title{font-size:16.5px;}
+  .card-desc{font-size:13px;}
+  .card-featured .card-body{padding:18px 16px;}
+  .card-featured .card-title{font-size:18px;}
+  .global-row{grid-template-columns:1fr;gap:6px;padding:14px 16px;}
+  .g-status{justify-self:start;}
+  .footer-inner{padding:32px 16px 40px;}
+  .site-footer{margin-top:56px;}
+  .hero::after{right:-320px;top:-360px;}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{transition:none !important;animation:none !important;}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="NINE COMPANY — 맨 위로">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <span class="brand-text">
+        <span class="brand-name">NINE COMPANY</span>
+        <span class="brand-sub lang-ko">공식 링크허브 · 디지털 상품 카탈로그</span>
+        <span class="brand-sub lang-en">Official Link Hub · Digital Product Catalog</span>
+      </span>
+    </a>
+    <div class="lang-toggle" role="group" aria-label="언어 선택 / Language">
+      <button type="button" class="lang-btn" data-lang-btn="ko" aria-pressed="true" aria-label="한국어">KR</button>
+      <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false" aria-label="English">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= KR VIEW ================= -->
+<div class="lang-view" data-lang="ko" id="view-ko">
+
+  <section class="hero" aria-labelledby="hero-title-ko">
+    <div class="hero-inner">
+      <p class="eyebrow">Official Link Hub · NINE COMPANY</p>
+      <h1 class="hero-title" id="hero-title-ko">1인 사장님 자동화와<br>크리에이터 키트, <em>한곳에.</em></h1>
+      <p class="hero-lead">엑셀 자동계산부터 쇼츠 대본, 2027 플래너까지 — NINE COMPANY의 완성된 디지털 상품 24종을 한곳에 모았습니다. 크몽에서 심사 중인 5종과 출시를 앞둔 14종, 해외 5종을 모두 담았습니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="https://kmong.com/@NineCompany" target="_blank" rel="noopener">크몽 @NineCompany 보기 <span class="arrow" aria-hidden="true">↗</span></a>
+        <button class="btn btn-ghost" type="button" data-lang-btn="en">English Catalog <span class="arrow" aria-hidden="true">→</span></button>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>완성 디지털 상품</dt><dd>24<small>종</small></dd></div>
+        <div><dt>크몽 심사 중</dt><dd>5<small>종</small></dd></div>
+        <div><dt>국내 출시 준비</dt><dd>14<small>종</small></dd></div>
+        <div><dt>Global (EN)</dt><dd>5<small>종</small></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <nav class="section-nav" aria-label="카테고리 바로가기">
+    <div class="section-nav-inner">
+      <a href="#kmong-pending">크몽 승인 대기 <b>5</b></a>
+      <a href="#kmong-upcoming">출시 예정 <b>7</b></a>
+      <a href="#industry-excel">업종별 엑셀 · 신년운세 <b>7</b></a>
+      <a href="#global-preview">해외 판매 <b>5</b></a>
+    </div>
+  </nav>
+
+  <!-- 01. 크몽 승인 대기 5종 -->
+  <section class="catalog-section" id="kmong-pending" aria-labelledby="h-kmong-pending">
+    <header class="section-head">
+      <p class="section-kicker"><span>01</span> KMONG · IN REVIEW</p>
+      <div class="section-title-row">
+        <h2 id="h-kmong-pending">크몽 승인 대기 <em>5종</em></h2>
+        <span class="status-pill"><i aria-hidden="true"></i>승인 대기 · 심사 중</span>
+      </div>
+      <p class="section-desc">크몽에 등록을 마치고 심사를 기다리는 5종입니다. 승인되면 아래 카드에서 크몽 <strong>@NineCompany</strong> 프로필로 이동합니다. (심사는 영업일 기준 7일 이내)</p>
+    </header>
+
+    <div class="grid">
+
+      <a class="card" href="https://kmong.com/@NineCompany" target="_blank" rel="noopener">
+        <div class="card-media"><img src="assets/img/km-02-boss-kit.webp" width="652" height="488" alt="1인 사장님 AI 업무 레시피30 + 자동계산 엑셀3종 썸네일 — 레시피 30개, 엑셀 3종, PDF 36쪽" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill"><i aria-hidden="true"></i>승인 대기</span><span class="card-id">2호 · #997609</span></div>
+          <h3 class="card-title">1인 사장님 AI 업무 레시피30 + 자동계산 엑셀3종</h3>
+          <p class="card-desc">마케팅·고객 응대·견적·재고를 AI 프롬프트로 처리하는 A4 36쪽 PDF와 자동계산 엑셀 3종을 묶은 대표 패키지.</p>
+          <ul class="chips">
+            <li>레시피 30개</li><li>엑셀 3종</li><li>PDF 36쪽</li><li>복붙 TXT</li>
+            <li>STANDARD 14,000원</li><li>DELUXE 19,000원</li><li>PREMIUM 29,000원</li>
+          </ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">Package</span><span class="price-main">14,000<small>원~</small></span></span>
+            <span class="card-cta">크몽에서 보기 <span aria-hidden="true">↗</span><span class="sr-only"> (새 창)</span></span>
+          </div>
+        </div>
+      </a>
+
+      <a class="card" href="https://kmong.com/@NineCompany" target="_blank" rel="noopener">
+        <div class="card-media"><img src="assets/img/km-01-shorts-30day.webp" width="652" height="488" alt="동기부여 쇼츠 30일 팩 썸네일 — 대본 151컷, 후킹 60선, A4 79쪽" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill"><i aria-hidden="true"></i>승인 대기</span><span class="card-id">1호 · #997670</span></div>
+          <h3 class="card-title">동기부여 쇼츠 30일 팩 — 대본 151컷 + 후킹 60선</h3>
+          <p class="card-desc">30일 치 동기부여 쇼츠 대본을 자막 컷 단위로 나눈 A4 79쪽 전자책. 매일 읽고 바로 찍는 대본집입니다.</p>
+          <ul class="chips">
+            <li>A4 79쪽</li><li>대본 151컷</li><li>후킹 60선</li><li>제목 3안 · 썸네일 2안</li><li>캡션 · CTA</li>
+          </ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">E-book</span><span class="price-main">10,000<small>원</small></span></span>
+            <span class="card-cta">크몽에서 보기 <span aria-hidden="true">↗</span><span class="sr-only"> (새 창)</span></span>
+          </div>
+        </div>
+      </a>
+
+      <a class="card" href="https://kmong.com/@NineCompany" target="_blank" rel="noopener">
+        <div class="card-media"><img src="assets/img/km-03-excel4-ai-copy.webp" width="652" height="488" alt="1인 사장님 엑셀 자동계산 4종 + AI 홍보문구 세팅 썸네일 — 엑셀 4종, AI 문구 30선, 리뷰 답글 30선" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill"><i aria-hidden="true"></i>승인 대기</span><span class="card-id">3호 · #997938</span></div>
+          <h3 class="card-title">1인 사장님 엑셀 자동계산 4종 + AI 홍보문구 세팅</h3>
+          <p class="card-desc">견적서·매출마진·재고·거래명세서 자동계산 엑셀 4종에 업종 맞춤 AI 홍보문구·리뷰 답글 템플릿 세팅까지.</p>
+          <ul class="chips">
+            <li>엑셀 4종</li><li>AI 문구 30선</li><li>리뷰 답글 30선</li><li>작업 2일 · 수정 2회</li>
+          </ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">Service</span><span class="price-main">9,000<small>원</small></span></span>
+            <span class="card-cta">크몽에서 보기 <span aria-hidden="true">↗</span><span class="sr-only"> (새 창)</span></span>
+          </div>
+        </div>
+      </a>
+
+      <a class="card" href="https://kmong.com/@NineCompany" target="_blank" rel="noopener">
+        <div class="card-media"><img src="assets/img/km-04-shorts-script-30.webp" width="652" height="488" alt="업종 맞춤 쇼츠 30일 대본 + 초반 3초 후킹 60선 썸네일 — 대본 30편, 후킹 60선, 제목 공식 12종" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill"><i aria-hidden="true"></i>승인 대기</span><span class="card-id">4호 · #997965</span></div>
+          <h3 class="card-title">업종 맞춤 쇼츠 30일 대본 + 초반 3초 후킹 60선</h3>
+          <p class="card-desc">업종과 팔고 싶은 상품에 맞춰 쓰는 숏폼 대본 30편과 첫 3초 후킹 60선, 제목 공식 12종, 30일 운영표.</p>
+          <ul class="chips">
+            <li>대본 30편</li><li>후킹 60선</li><li>제목 공식 12종</li><li>썸네일 문구 2안</li><li>작업 3일 · 수정 1회</li>
+          </ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">Service</span><span class="price-main">9,000<small>원</small></span></span>
+            <span class="card-cta">크몽에서 보기 <span aria-hidden="true">↗</span><span class="sr-only"> (새 창)</span></span>
+          </div>
+        </div>
+      </a>
+
+      <a class="card" href="https://kmong.com/@NineCompany" target="_blank" rel="noopener">
+        <div class="card-media"><img src="assets/img/km-05-review-copy-100.webp" width="652" height="488" alt="가게 홍보 문구·리뷰 답글 AI 템플릿 100선 썸네일 — 리뷰 답글 50선, 홍보 문구 30선, 안내문 20선" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill"><i aria-hidden="true"></i>승인 대기</span><span class="card-id">5호 · #998000</span></div>
+          <h3 class="card-title">가게 홍보 문구·리뷰 답글 AI 템플릿 100선</h3>
+          <p class="card-desc">리뷰 답글 50선·홍보 문구 30선·안내문 20선과 AI 프롬프트 5종, 상황별 분류표를 담은 복붙 문구집.</p>
+          <ul class="chips">
+            <li>리뷰 답글 50선</li><li>홍보 문구 30선</li><li>안내문 20선</li><li>AI 프롬프트 5종</li><li>작업 2일 · 수정 2회</li>
+          </ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">Service</span><span class="price-main">9,000<small>원</small></span></span>
+            <span class="card-cta">크몽에서 보기 <span aria-hidden="true">↗</span><span class="sr-only"> (새 창)</span></span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- 02. 크몽 출시 예정 7종 -->
+  <section class="catalog-section" id="kmong-upcoming" aria-labelledby="h-kmong-upcoming">
+    <header class="section-head">
+      <p class="section-kicker"><span>02</span> KMONG · SCHEDULED</p>
+      <div class="section-title-row">
+        <h2 id="h-kmong-upcoming">크몽 출시 예정 <em>7종</em></h2>
+        <span class="status-pill is-blue"><i aria-hidden="true"></i>임시저장/출시 예정</span>
+      </div>
+      <p class="section-desc">사장님 도구함 시리즈 — 자동계산 엑셀 4종과 문구 팩 3종입니다. <strong>2026년 12월 28일 00시 제출 예정</strong>이며 현재는 임시저장 상태입니다. 표기 9,900원은 크몽 1,000원 단위 기준으로 9,000원 또는 10,000원이 적용됩니다.</p>
+    </header>
+
+    <div class="grid">
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/batch1-01-quote.webp" width="652" height="488" alt="견적서 자동계산 엑셀 썸네일 — 품목 드롭다운, 부가세 자동 계산" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-blue"><i aria-hidden="true"></i>임시저장/출시 예정</span><span class="card-id">01 · 엑셀 단품</span></div>
+          <h3 class="card-title">견적서 자동계산 엑셀 — 품목 고르면 부가세까지 자동</h3>
+          <p class="card-desc">품목DB에서 품목을 고르면 규격·단가·공급가액·부가세·총액이 자동 계산되는 A4 견적서 엑셀입니다.</p>
+          <ul class="chips"><li>수식 33개</li><li>A4 1장</li><li>품목 드롭다운</li><li>xlsx · 가이드 PDF · README</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">예정가</span><span class="price-main">9,900<small>원</small></span></span>
+            <span class="card-cta card-cta-off">출시 예정</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/batch1-02-margin.webp" width="652" height="488" alt="매출·마진 대시보드 엑셀 썸네일 — 채널별 순이익·마진율 자동" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-blue"><i aria-hidden="true"></i>임시저장/출시 예정</span><span class="card-id">02 · 엑셀 단품</span></div>
+          <h3 class="card-title">매출·마진 대시보드 엑셀 — 채널별 순이익·마진율 자동</h3>
+          <p class="card-desc">날짜·채널·수량·판매가·원가·수수료율만 적으면 매출·순이익·마진율과 채널별 요약 차트가 자동으로 채워집니다.</p>
+          <ul class="chips"><li>수식 265개</li><li>채널별 요약 · 차트</li><li>판매 장부</li><li>xlsx · 가이드 PDF</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">예정가</span><span class="price-main">9,900<small>원</small></span></span>
+            <span class="card-cta card-cta-off">출시 예정</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/batch1-03-inventory.webp" width="652" height="488" alt="재고관리 자동화 엑셀 썸네일 — 발주필요·현재고 자동 계산" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-blue"><i aria-hidden="true"></i>임시저장/출시 예정</span><span class="card-id">03 · 엑셀 단품</span></div>
+          <h3 class="card-title">재고관리 자동화 엑셀 — 발주필요·현재고 자동 계산</h3>
+          <p class="card-desc">입출고를 한 줄씩 기록하면 품목별 현재고·상태(발주필요/정상)·부족수량이 자동으로 바뀌는 재고관리 엑셀입니다.</p>
+          <ul class="chips"><li>수식 161개</li><li>발주필요 자동</li><li>부족수량 자동</li><li>xlsx · 가이드 PDF</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">예정가</span><span class="price-main">9,900<small>원</small></span></span>
+            <span class="card-cta card-cta-off">출시 예정</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/batch1-04-invoice.webp" width="652" height="488" alt="거래명세서·발주서 빈양식 엑셀 썸네일 — 합계·부가세 자동 계산" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-blue"><i aria-hidden="true"></i>임시저장/출시 예정</span><span class="card-id">04 · 엑셀 단품</span></div>
+          <h3 class="card-title">거래명세서·발주서 빈양식 엑셀 — 합계·부가세 자동 계산</h3>
+          <p class="card-desc">품목·수량·단가만 적으면 공급가액·세액·합계가 자동 계산되는 A4 세로 1장 인쇄용 거래명세서와 발주서.</p>
+          <ul class="chips"><li>수식 47개</li><li>A4 세로 1장</li><li>거래명세서 + 발주서</li><li>xlsx · 가이드 PDF</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">예정가</span><span class="price-main">9,900<small>원</small></span></span>
+            <span class="card-cta card-cta-off">출시 예정</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/batch1-05-review-100.webp" width="652" height="488" alt="리뷰 답글 AI 템플릿 100선 썸네일 — 업종별 복붙 문구, A4 24쪽" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-blue"><i aria-hidden="true"></i>임시저장/출시 예정</span><span class="card-id">05 · 문구 팩</span></div>
+          <h3 class="card-title">리뷰 답글 AI 템플릿 100선 — 업종별 복붙 문구</h3>
+          <p class="card-desc">카페·음식점·미용실·쇼핑몰·병원·학원 리뷰에 바로 복붙하는 답글 100문장(업종별 20×5)과 짧은 한 줄 버전.</p>
+          <ul class="chips"><li>A4 24쪽 PDF</li><li>복붙 TXT</li><li>업종별 5파트 × 20</li><li>별점·상황별 태그</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">예정가</span><span class="price-main">9,900<small>원</small></span></span>
+            <span class="card-cta card-cta-off">출시 예정</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/batch1-06-insta-100.webp" width="652" height="488" alt="인스타·릴스 홍보문구 100선 썸네일 — 후킹·DM 유도 세트, A4 24쪽" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-blue"><i aria-hidden="true"></i>임시저장/출시 예정</span><span class="card-id">06 · 문구 팩</span></div>
+          <h3 class="card-title">인스타·릴스 홍보문구 100선 — 후킹·DM 유도 세트</h3>
+          <p class="card-desc">후킹·정보·후기·프로모션·DM 유도 5가지 유형의 인스타·릴스 홍보 문구 100개(첫 줄→본문→마무리 3줄 세트).</p>
+          <ul class="chips"><li>A4 24쪽 PDF</li><li>복붙 TXT</li><li>5유형 × 20</li><li>추천 해시태그</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">예정가</span><span class="price-main">9,900<small>원</small></span></span>
+            <span class="card-cta card-cta-off">출시 예정</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/batch1-07-threads-50.webp" width="652" height="488" alt="스레드 글쓰기 템플릿 50선 썸네일 — 첫 줄 훅 복붙 세트, A4 20쪽" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-blue"><i aria-hidden="true"></i>임시저장/출시 예정</span><span class="card-id">07 · 문구 팩</span></div>
+          <h3 class="card-title">스레드 글쓰기 템플릿 50선 — 첫 줄 훅 복붙 세트</h3>
+          <p class="card-desc">첫 줄 훅·본문 전개·첫 답글 분리형·참여 유도·판매 홍보 5가지 유형의 스레드 템플릿 50개와 완성 예시 3편.</p>
+          <ul class="chips"><li>A4 20쪽 PDF</li><li>복붙 TXT</li><li>5유형 × 10</li><li>부록 완성 예시 3편</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">예정가</span><span class="price-main">9,900<small>원</small></span></span>
+            <span class="card-cta card-cta-off">출시 예정</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 03. 업종별 엑셀 6종 + 2027 신년운세 -->
+  <section class="catalog-section" id="industry-excel" aria-labelledby="h-industry">
+    <header class="section-head">
+      <p class="section-kicker"><span>03</span> Industry Excel · 2027 Fortune</p>
+      <div class="section-title-row">
+        <h2 id="h-industry">업종별 엑셀 6종 · 2027 신년운세 <em>7종</em></h2>
+        <span class="status-pill is-muted"><i aria-hidden="true"></i>출시 준비</span>
+      </div>
+      <p class="section-desc">카페·음식점·미용실·위탁판매·학원·1인사업자까지 업종별 자동계산 엑셀 6종과 <strong>2027 정미년 신년운세 셀프 워크북</strong>입니다. 출시 준비 중이며, 크몽 등록이 끝나면 이 페이지에 링크를 연결합니다.</p>
+    </header>
+
+    <div class="grid">
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/batch2-08-cafe.webp" width="652" height="488" alt="카페 원가·마진 계산기 엑셀 썸네일 — 메뉴별 원가율 자동" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-muted"><i aria-hidden="true"></i>출시 준비</span><span class="card-id">08 · 카페</span></div>
+          <h3 class="card-title">카페 원가·마진 계산기 엑셀 — 메뉴별 원가율 자동</h3>
+          <p class="card-desc">재료 구매단가와 레시피 사용량만 적으면 메뉴별 재료원가·원가율·마진과 손익분기 월/일 매출까지 자동 계산합니다.</p>
+          <ul class="chips"><li>수식 477개</li><li>시트 6개</li><li>재료 20종 · 메뉴 10종 예시</li><li>손익분기 자동</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">예정가</span><span class="price-main">9,900<small>원</small></span></span>
+            <span class="card-cta card-cta-off">출시 준비</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/batch2-09-restaurant.webp" width="652" height="488" alt="음식점 월 손익 엑셀 썸네일 — 식자재·배달수수료 자동 정산" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-muted"><i aria-hidden="true"></i>출시 준비</span><span class="card-id">09 · 음식점</span></div>
+          <h3 class="card-title">음식점 월 손익 엑셀 — 식자재·배달수수료 자동 정산</h3>
+          <p class="card-desc">홀·배달·포장 매출과 식자재·인건비·임대료를 적으면 배달앱 수수료·순매출·순이익·식자재 원가율을 자동 정산합니다.</p>
+          <ul class="chips"><li>수식 317개</li><li>시트 5개</li><li>채널별 매출 · 객단가</li><li>손익분기 매출</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">예정가</span><span class="price-main">9,900<small>원</small></span></span>
+            <span class="card-cta card-cta-off">출시 준비</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/batch2-10-salon.webp" width="652" height="488" alt="미용실 시술정산 엑셀 썸네일 — 객단가·인센티브 자동" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-muted"><i aria-hidden="true"></i>출시 준비</span><span class="card-id">10 · 미용실 · 네일샵</span></div>
+          <h3 class="card-title">미용실 시술정산 엑셀 — 객단가·인센티브 자동</h3>
+          <p class="card-desc">시술을 한 건씩 기록하면 디자이너별 시술건수·총매출·평균 객단가·재방문율·인센티브·매출이익을 자동 정산합니다.</p>
+          <ul class="chips"><li>수식 572개</li><li>시트 5개</li><li>디자이너별 정산</li><li>재방문율</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">예정가</span><span class="price-main">9,900<small>원</small></span></span>
+            <span class="card-cta card-cta-off">출시 준비</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/batch2-11-smartstore.webp" width="652" height="488" alt="스마트스토어·쿠팡 위탁판매 마진 계산기 엑셀 썸네일 — 순이익·ROI 자동" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-muted"><i aria-hidden="true"></i>출시 준비</span><span class="card-id">11 · 스마트스토어 · 쿠팡</span></div>
+          <h3 class="card-title">위탁판매 마진 계산기 엑셀 — 순이익·ROI 자동</h3>
+          <p class="card-desc">판매가·도매가·배송비·마켓 수수료·광고비·반품 예비율을 넣으면 수수료·순이익·마진율·ROI·최소 판매가를 자동 계산합니다.</p>
+          <ul class="chips"><li>수식 369개</li><li>시트 4개</li><li>마켓별 수수료</li><li>최소 판매가 · ROI</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">예정가</span><span class="price-main">9,900<small>원</small></span></span>
+            <span class="card-cta card-cta-off">출시 준비</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/batch2-12-academy.webp" width="652" height="488" alt="학원·공부방 수강료·미납 관리 엑셀 썸네일 — 다음달 갱신 알림" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-muted"><i aria-hidden="true"></i>출시 준비</span><span class="card-id">12 · 학원 · 공부방</span></div>
+          <h3 class="card-title">학원 수강료·미납 관리 엑셀 — 다음달 갱신 알림</h3>
+          <p class="card-desc">학생별 월 수강료·납부·미납액을 자동 합계하고 반별 수납률과 다음 달 청구 누락·미납 알림까지 챙겨 줍니다.</p>
+          <ul class="chips"><li>수식 781개</li><li>시트 6개</li><li>반별 수납률</li><li>다음달 갱신 알림</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">예정가</span><span class="price-main">9,900<small>원</small></span></span>
+            <span class="card-cta card-cta-off">출시 준비</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/batch2-13-cashflow.webp" width="652" height="488" alt="1인사업자 현금흐름 달력 엑셀 썸네일 — 고정비·세금 적립" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-muted"><i aria-hidden="true"></i>출시 준비</span><span class="card-id">13 · 1인 사업자</span></div>
+          <h3 class="card-title">1인사업자 현금흐름 달력 엑셀 — 고정비·세금 적립</h3>
+          <p class="card-desc">고정비 결제일을 달력으로 보여 주고 월별 입금·출금·세금 적립금·월말 잔고를 12개월 미리 시뮬레이션합니다.</p>
+          <ul class="chips"><li>수식 323개</li><li>시트 4개</li><li>12개월 시뮬레이션</li><li>세금 적립금</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">예정가</span><span class="price-main">9,900<small>원</small></span></span>
+            <span class="card-cta card-cta-off">출시 준비</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-featured">
+        <div class="card-media"><img src="assets/img/fortune-2027.webp" width="652" height="488" alt="2027 정미년 신년운세 셀프 워크북 썸네일 — 12개월 워크시트, 12띠 가이드, AI 프롬프트 20선" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-muted"><i aria-hidden="true"></i>출시 준비</span><span class="card-id">2027 · A4 51쪽</span></div>
+          <h3 class="card-title">2027 정미년 신년운세 셀프 워크북 — 사주·타로·AI 프롬프트 20선</h3>
+          <p class="card-desc">2027 정미년(붉은 양의 해) 한 해를 12개월 워크시트·12띠 가이드·사주·오행 정리 시트·타로 기록지·AI 프롬프트 20선으로 직접 채우는 A4 51쪽 PDF 워크북입니다. 복붙용 TXT와 엑셀용 CSV 체크리스트도 함께 들어 있습니다.</p>
+          <ul class="chips"><li>A4 51쪽 PDF</li><li>12개월 워크시트</li><li>12띠 가이드</li><li>사주 · 오행 정리</li><li>타로 기록지</li><li>AI 프롬프트 20선</li><li>TXT · CSV</li></ul>
+          <p class="card-note">※ 오락·자기성찰 목적의 셀프 워크북입니다. 미래·성공을 확정하거나 보장하지 않습니다.</p>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">예정가</span><span class="price-main">9,900<small>원</small></span></span>
+            <span class="card-cta card-cta-off">출시 준비</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 04. 해외 판매 (EN) 미리보기 -->
+  <section class="catalog-section" id="global-preview" aria-labelledby="h-global">
+    <header class="section-head">
+      <p class="section-kicker"><span>04</span> Global · English</p>
+      <div class="section-title-row">
+        <h2 id="h-global">해외 판매 <em>5종</em></h2>
+        <span class="status-pill"><i aria-hidden="true"></i>곧 오픈 · 출간 준비</span>
+      </div>
+      <p class="section-desc">영문 상품 5종은 <strong>Gumroad 3종</strong>(곧 오픈, $9) · <strong>Etsy 1종</strong>(곧 오픈, $9) · <strong>Amazon KDP 1종</strong>(출간 준비, $9.99)로 판매를 준비하고 있습니다. 아직 구매 링크가 열리지 않아 아래 카드에는 링크를 연결하지 않았습니다.</p>
+    </header>
+
+    <div class="global-list">
+      <div class="global-row">
+        <span class="g-platform">Gumroad</span>
+        <div class="g-main"><strong>3종 · 곧 오픈 · $9</strong><span>30-Day Shorts Script System · Solopreneur Business Excel Kit · 2027 Year-Ahead Tarot &amp; Self-Reflection Workbook</span></div>
+        <span class="g-status">곧 오픈</span>
+      </div>
+      <div class="global-row">
+        <span class="g-platform">Etsy</span>
+        <div class="g-main"><strong>1종 · 곧 오픈 · $9</strong><span>2027 Habit &amp; Budget Planner — printable PDF + automated Excel tracker</span></div>
+        <span class="g-status">곧 오픈</span>
+      </div>
+      <div class="global-row">
+        <span class="g-platform">Amazon KDP</span>
+        <div class="g-main"><strong>1종 · 출간 준비 · $9.99</strong><span>2027 Habit &amp; Budget Journal — 120-page 6 × 9 in paperback</span></div>
+        <span class="g-status">출간 준비</span>
+      </div>
+    </div>
+
+    <div class="sec-foot">
+      <button class="btn btn-ghost" type="button" data-lang-btn="en">View English Catalog <span class="arrow" aria-hidden="true">→</span></button>
+      <a class="btn btn-gold" href="https://kmong.com/@NineCompany" target="_blank" rel="noopener">크몽 @NineCompany <span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+</div>
+
+<!-- ================= EN VIEW ================= -->
+<div class="lang-view" data-lang="en" id="view-en" hidden>
+
+  <section class="hero" aria-labelledby="hero-title-en">
+    <div class="hero-inner">
+      <p class="eyebrow">Global · English Catalog</p>
+      <h1 class="hero-title hero-title--serif" id="hero-title-en">Digital kits for solopreneurs <em>&amp; creators.</em></h1>
+      <p class="hero-lead">English-language digital products from NINE COMPANY — Shorts scripts you can film today, automated Excel kits for one-person businesses and 2027 planners. Launching on Gumroad, Etsy and Amazon KDP.</p>
+      <div class="hero-actions">
+        <button class="btn btn-gold" type="button" data-lang-btn="ko"><span class="arrow" aria-hidden="true">←</span> 한국어 카탈로그 보기 (KR)</button>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>Digital products</dt><dd>5<small>titles</small></dd></div>
+        <div><dt>Gumroad</dt><dd>3<small>titles</small></dd></div>
+        <div><dt>Etsy</dt><dd>1<small>title</small></dd></div>
+        <div><dt>Amazon KDP</dt><dd>1<small>title</small></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <nav class="section-nav" aria-label="Jump to a section">
+    <div class="section-nav-inner">
+      <a href="#gumroad">Gumroad <b>3</b></a>
+      <a href="#etsy">Etsy <b>1</b></a>
+      <a href="#kdp">Amazon KDP <b>1</b></a>
+    </div>
+  </nav>
+
+  <!-- EN 01. Gumroad 3종 -->
+  <section class="catalog-section" id="gumroad" aria-labelledby="h-gumroad">
+    <header class="section-head">
+      <p class="section-kicker"><span>01</span> Gumroad · English</p>
+      <div class="section-title-row">
+        <h2 id="h-gumroad">Gumroad <em>3 titles</em></h2>
+        <span class="status-pill"><i aria-hidden="true"></i>Coming soon</span>
+      </div>
+      <p class="section-desc">Three English-language products launching on Gumroad at a <strong>$9 launch price</strong>. No checkout links are live yet — this page will be updated as soon as the stores open.</p>
+    </header>
+
+    <div class="grid">
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/en-gumroad-shorts.webp" width="960" height="540" alt="30-Day Shorts Script System cover — 30 scripts, 151 subtitle cuts, 60 hooks, 79-page US Letter PDF" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill"><i aria-hidden="true"></i>Coming soon</span><span class="card-id">Gumroad · EN v1</span></div>
+          <h3 class="card-title">30-Day Shorts Script System</h3>
+          <p class="card-desc">30 done-for-you motivational Shorts scripts split into 151 subtitle cuts, with 60 3-second hooks, titles, thumbnail lines, captions and a 19-column upload tracker.</p>
+          <ul class="chips"><li>79-page PDF</li><li>30 scripts · 151 cuts</li><li>60 hooks</li><li>7 AI prompts</li><li>CSV tracker</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">Launch · regular $14</span><span class="price-main">$9</span></span>
+            <span class="card-cta card-cta-off">Coming soon</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/en-gumroad-solopreneur.webp" width="960" height="540" alt="Solopreneur Business Excel Kit cover — 4 automated USD Excel templates: Quote Builder, Sales Margin Dashboard, Inventory Tracker, Invoice and PO" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill"><i aria-hidden="true"></i>Coming soon</span><span class="card-id">Gumroad · EN v1</span></div>
+          <h3 class="card-title">Solopreneur Business Excel Kit</h3>
+          <p class="card-desc">4 automated USD Excel workbooks — Quote Builder, Sales Margin Dashboard, Inventory Tracker and a print-ready Invoice &amp; Purchase Order — plus a 1-page Quick Start Guide.</p>
+          <ul class="chips"><li>4 Excel templates</li><li>506 formulas · 0 errors</li><li>USD formatting</li><li>1-page guide</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">Launch · regular $19</span><span class="price-main">$9</span></span>
+            <span class="card-cta card-cta-off">Coming soon</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><img src="assets/img/en-gumroad-tarot.webp" width="960" height="540" alt="2027 Year-Ahead Tarot and Self-Reflection Workbook cover — 45-page US Letter PDF, 12 month pages, 30 questions, 20 AI prompts" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill"><i aria-hidden="true"></i>Coming soon</span><span class="card-id">Gumroad · EN v1</span></div>
+          <h3 class="card-title">2027 Year-Ahead Tarot &amp; Self-Reflection Workbook</h3>
+          <p class="card-desc">A month-by-month 2027 journal — 12 month pages, 22 Major Arcana keywords, a year-ahead spread, 30 reflection questions and 20 AI prompts. For entertainment and self-reflection only.</p>
+          <ul class="chips"><li>45-page PDF</li><li>12 month pages</li><li>30 questions · 20 AI prompts</li><li>CSV checklist</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">Launch · regular $15</span><span class="price-main">$9</span></span>
+            <span class="card-cta card-cta-off">Coming soon</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- EN 02. Etsy -->
+  <section class="catalog-section" id="etsy" aria-labelledby="h-etsy">
+    <header class="section-head">
+      <p class="section-kicker"><span>02</span> Etsy · English</p>
+      <div class="section-title-row">
+        <h2 id="h-etsy">Etsy <em>1 title</em></h2>
+        <span class="status-pill"><i aria-hidden="true"></i>Coming soon</span>
+      </div>
+      <p class="section-desc">A printable planner and automated tracker for 2027, opening on Etsy at <strong>$9</strong>. No checkout link is live yet.</p>
+    </header>
+
+    <div class="grid">
+
+      <article class="card card-featured">
+        <div class="card-media"><img src="assets/img/en-etsy-planner.webp" width="1000" height="750" alt="2027 Habit and Budget Planner cover — 69 printable pages, automated Excel tracker, US Letter and A4" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill"><i aria-hidden="true"></i>Coming soon</span><span class="card-id">Etsy · 2027 Edition</span></div>
+          <h3 class="card-title">2027 Habit &amp; Budget Planner</h3>
+          <p class="card-desc">69 printable pages (US Letter + A4) plus an automated 9-sheet Excel tracker — monthly calendar, habit tracker, expense log, dashboard and savings rate on one page.</p>
+          <ul class="chips"><li>69-page PDF · US Letter + A4</li><li>Excel · 9 sheets</li><li>12 months × 4 pages</li><li>Habit &amp; budget dashboard</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">Launch price</span><span class="price-main">$9</span></span>
+            <span class="card-cta card-cta-off">Coming soon</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- EN 03. Amazon KDP -->
+  <section class="catalog-section" id="kdp" aria-labelledby="h-kdp">
+    <header class="section-head">
+      <p class="section-kicker"><span>03</span> Amazon KDP · English</p>
+      <div class="section-title-row">
+        <h2 id="h-kdp">Amazon KDP <em>1 title</em></h2>
+        <span class="status-pill is-muted"><i aria-hidden="true"></i>In preparation</span>
+      </div>
+      <p class="section-desc">A 120-page paperback journal for 2027, in preparation for Amazon KDP at <strong>$9.99</strong>. Paperback only — no e-book edition is planned.</p>
+    </header>
+
+    <div class="grid">
+
+      <article class="card card-featured">
+        <div class="card-media"><img src="assets/img/en-kdp-journal.webp" width="576" height="864" alt="2027 Habit and Budget Journal title page — 12 months, 120 pages, 6 by 9 inches" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-muted"><i aria-hidden="true"></i>In preparation</span><span class="card-id">Amazon KDP · Paperback</span></div>
+          <h3 class="card-title">2027 Habit &amp; Budget Journal</h3>
+          <p class="card-desc">A 120-page 6 × 9 in paperback — 12 months × 8 pages of monthly goals, budget tracker, weekly habit grid, weekly check-in and monthly reflection.</p>
+          <ul class="chips"><li>120 pages</li><li>6 × 9 in paperback</li><li>Black &amp; white interior</li><li>12 months × 8 pages</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">Planned price</span><span class="price-main">$9.99</span></span>
+            <span class="card-cta card-cta-off">In preparation</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="sec-foot">
+      <button class="btn btn-ghost" type="button" data-lang-btn="ko"><span class="arrow" aria-hidden="true">←</span> 한국어 카탈로그로 돌아가기</button>
+    </div>
+  </section>
+
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <div>
+        <strong>NINE COMPANY</strong>
+        <p class="lang-ko">1인 사장님 자동화 · 크리에이터 키트</p>
+        <p class="lang-en">Automation kits for one-person businesses &amp; creators</p>
+      </div>
+    </div>
+
+    <div class="footer-notice lang-ko">
+      <h2>안내 및 고지</h2>
+      <ul>
+        <li>본 페이지의 모든 디지털 상품은 <strong>AI를 활용해 제작하고 사람이 검수·편집</strong>했습니다.</li>
+        <li>수익·매출·조회수·구독자·성과를 보장하지 않으며, 결과는 개인과 상황에 따라 다릅니다.</li>
+        <li>2027 신년운세·타로 상품은 <strong>오락·자기성찰 목적</strong>이며, 미래를 확정하거나 의료·법률·투자 조언을 제공하지 않습니다.</li>
+        <li>가격·구성·출시 일정은 변경될 수 있습니다. 표기 가격은 세금·플랫폼 수수료 별도 기준입니다.</li>
+        <li>이 페이지에는 판매량·리뷰·후기 수치를 표기하지 않습니다.</li>
+      </ul>
+      <p class="footer-copy">
+        <span>© 2026 NINE COMPANY. All rights reserved.</span>
+        <span><a href="https://kmong.com/@NineCompany" target="_blank" rel="noopener">크몽 @NineCompany ↗</a></span>
+      </p>
+    </div>
+
+    <div class="footer-notice lang-en">
+      <h2>Notice &amp; Disclosure</h2>
+      <ul>
+        <li>All digital products on this page are <strong>created with AI assistance and reviewed and edited by a human</strong>.</li>
+        <li>No guarantee of income, sales, views, subscribers or results. Outcomes vary by person and situation.</li>
+        <li>The 2027 Fortune &amp; Tarot products are <strong>for entertainment and self-reflection only</strong> and do not predict the future or provide medical, legal or financial advice.</li>
+        <li>Prices, contents and release dates are subject to change. Prices exclude taxes and platform fees.</li>
+        <li>No sales volume, review counts or testimonials are shown on this page.</li>
+      </ul>
+      <p class="footer-copy">
+        <span>© 2026 NINE COMPANY. All rights reserved.</span>
+        <span><a href="https://kmong.com/@NineCompany" target="_blank" rel="noopener">Kmong @NineCompany ↗</a></span>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var views = document.querySelectorAll('.lang-view');
+  var toggles = document.querySelectorAll('.lang-btn');
+  var titles = {
+    ko: 'NINE COMPANY — 공식 링크허브 · 디지털 상품 카탈로그',
+    en: 'NINE COMPANY — Official Link Hub · Digital Product Catalog'
+  };
+  function setLang(lang, updateHash) {
+    lang = lang === 'en' ? 'en' : 'ko';
+    root.setAttribute('data-lang', lang);
+    root.setAttribute('lang', lang);
+    for (var i = 0; i < views.length; i++) {
+      views[i].hidden = views[i].getAttribute('data-lang') !== lang;
+    }
+    for (var j = 0; j < toggles.length; j++) {
+      toggles[j].setAttribute('aria-pressed', toggles[j].getAttribute('data-lang-btn') === lang ? 'true' : 'false');
+    }
+    document.title = titles[lang];
+    if (updateHash) {
+      var hash = lang === 'en' ? '#en' : '#top';
+      if (history.replaceState) { history.replaceState(null, '', hash); }
+      window.scrollTo(0, 0);
+    }
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target.closest('[data-lang-btn]') : null;
+    if (!t) { return; }
+    e.preventDefault();
+    setLang(t.getAttribute('data-lang-btn'), true);
+  });
+  var initial = 'ko';
+  if (location.hash === '#en' || /[?&]lang=en(?:&|$)/.test(location.search)) { initial = 'en'; }
+  setLang(initial, false);
+})();
+</script>
+</body>
+</html>
