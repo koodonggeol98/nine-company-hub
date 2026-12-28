@@ -6,9 +6,9 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0F1B2D">
 <title>NINE COMPANY — 공식 링크허브 · 디지털 상품 카탈로그</title>
-<meta name="description" content="NINE COMPANY 공식 링크허브 — 1인 사장님 자동화·크리에이터 키트·2027 플래너 디지털 상품 33종(크몽 22종 · Global EN 9종 · JP LINE 스티커 2종)을 한곳에 정리한 공식 카탈로그.">
+<meta name="description" content="NINE COMPANY 공식 링크허브 — 1인 사장님 자동화·크리에이터 키트·2027 플래너 디지털 상품 35종(크몽 22종 · Global EN 11종 · JP LINE 스티커 2종)과 무료 계산기 3종을 한곳에 정리한 공식 카탈로그.">
 <meta property="og:title" content="NINE COMPANY — 공식 링크허브 · 디지털 상품 카탈로그">
-<meta property="og:description" content="엑셀 자동계산부터 쇼츠 대본, 2027 가계부·플래너, LINE 스티커까지 — NINE COMPANY의 완성된 디지털 상품 33종.">
+<meta property="og:description" content="엑셀 자동계산부터 쇼츠 대본, 2027 가계부·플래너, LINE 스티커, $29 올인원 번들까지 — NINE COMPANY의 완성된 디지털 상품 35종.">
 <meta property="og:type" content="website">
 <style>
 /* ---------- Local fonts (self-hosted · no external requests) ---------- */
@@ -112,6 +112,15 @@ html[data-lang="en"] .lang-ko{display:none !important;}
 .btn-ghost:hover{border-color:var(--gold);background:rgba(212,175,55,.08);}
 .btn .arrow{font-size:13px;line-height:1;}
 
+/* ---------- Free tools banner ---------- */
+.free-tools{max-width:var(--maxw);margin:20px auto 0;padding:0 24px;}
+.free-tools a{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 22px;border:1px solid var(--line-gold);border-radius:16px;background:linear-gradient(100deg,rgba(212,175,55,.16),rgba(212,175,55,.04) 58%,rgba(27,47,77,.55));text-decoration:none;color:var(--cream);transition:transform .15s ease,border-color .15s ease,background .15s ease;}
+.free-tools a:hover,.free-tools a:focus-visible{border-color:var(--gold);transform:translateY(-2px);}
+.free-tools .ft-kicker{display:block;font-size:11px;font-weight:700;letter-spacing:.15em;color:var(--gold);text-transform:uppercase;}
+.free-tools .ft-title{display:block;margin-top:4px;font-size:16px;font-weight:800;line-height:1.4;letter-spacing:-.015em;word-break:keep-all;}
+.free-tools .ft-desc{display:block;margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55;word-break:keep-all;}
+.free-tools .ft-cta{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;padding:11px 18px;border-radius:999px;background:linear-gradient(180deg,#E6C55E,#C9A233);color:var(--navy-900);font-size:13px;font-weight:800;line-height:1;white-space:nowrap;}
+
 /* ---------- Section nav (sticky chips) ---------- */
 .section-nav{position:sticky;top:var(--header-h);z-index:40;background:rgba(10,19,34,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
 .section-nav-inner{max-width:var(--maxw);margin:0 auto;padding:10px 24px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
@@ -119,6 +128,7 @@ html[data-lang="en"] .lang-ko{display:none !important;}
 .section-nav a{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border:1px solid var(--line-gold);border-radius:999px;background:rgba(255,255,255,.02);color:var(--cream);font-size:12.5px;font-weight:600;text-decoration:none;white-space:nowrap;transition:border-color .15s ease,background .15s ease;}
 .section-nav a:hover{border-color:var(--gold);background:rgba(212,175,55,.08);}
 .section-nav a b{font-family:var(--font-serif);font-size:13px;font-weight:700;color:var(--gold-soft);}
+.section-nav a.is-ext{border-color:rgba(212,175,55,.55);background:rgba(212,175,55,.08);color:var(--gold-soft);}
 
 /* ---------- Catalog sections ---------- */
 .catalog-section{max-width:var(--maxw);margin:0 auto;padding:56px 24px 6px;scroll-margin-top:calc(var(--header-h) + 62px);}
@@ -222,6 +232,10 @@ a.card:hover .card-cta{color:var(--gold-soft);border-bottom-color:var(--gold);}
   .hero-stats dt{font-size:10px;letter-spacing:.06em;}
   .hero-stats dd{font-size:23px;margin-top:5px;}
   .section-nav-inner{padding:8px 16px;}
+  .free-tools{margin-top:14px;padding:0 16px;}
+  .free-tools a{flex-direction:column;align-items:flex-start;gap:12px;padding:14px 16px;}
+  .free-tools .ft-title{font-size:14.5px;}
+  .free-tools .ft-cta{width:100%;justify-content:center;}
   .catalog-section{padding:40px 16px 4px;}
   .section-desc{font-size:13.5px;margin-bottom:20px;}
   .grid{grid-template-columns:1fr;gap:14px;}
@@ -230,6 +244,7 @@ a.card:hover .card-cta{color:var(--gold-soft);border-bottom-color:var(--gold);}
   .card-desc{font-size:13px;}
   .card-featured .card-body{padding:18px 16px;}
   .card-featured .card-title{font-size:18px;}
+  .card-foot{flex-wrap:wrap;}
   .global-row{grid-template-columns:1fr;gap:6px;padding:14px 16px;}
   .g-status{justify-self:start;}
   .footer-inner{padding:32px 16px 40px;}
@@ -271,20 +286,32 @@ a.card:hover .card-cta{color:var(--gold-soft);border-bottom-color:var(--gold);}
     <div class="hero-inner">
       <p class="eyebrow">Official Link Hub · NINE COMPANY</p>
       <h1 class="hero-title" id="hero-title-ko">1인 사장님 자동화와<br>크리에이터 키트, <em>한곳에.</em></h1>
-      <p class="hero-lead">엑셀 자동계산부터 쇼츠 대본, 2027 가계부·플래너, LINE 스티커까지 — NINE COMPANY의 완성된 디지털 상품 33종을 한곳에 모았습니다. 크몽 22종(판매중 1종 · 승인 대기 9종 · 임시저장 12종)과 해외 11종(EN 9 · JP 2)을 모두 담았습니다.</p>
+      <p class="hero-lead">엑셀 자동계산부터 쇼츠 대본, 2027 가계부·플래너, LINE 스티커까지 — NINE COMPANY의 완성된 디지털 상품 35종을 한곳에 모았습니다. 크몽 22종(판매중 1종 · 승인 대기 9종 · 임시저장 12종)과 해외 13종(EN 11 · JP 2)을 모두 담았습니다.</p>
       <div class="hero-actions">
         <a class="btn btn-gold" href="https://kmong.com/@NineCompany" target="_blank" rel="noopener">크몽 @NineCompany 보기 <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost" href="https://koodonggeol98.github.io/nine-company-calculators/" target="_blank" rel="noopener">무료 계산기 3종 <span class="arrow" aria-hidden="true">↗</span></a>
         <button class="btn btn-ghost" type="button" data-lang-btn="en">English Catalog <span class="arrow" aria-hidden="true">→</span></button>
       </div>
       <dl class="hero-stats is-5">
-        <div><dt>완성 디지털 상품</dt><dd>33<small>종</small></dd></div>
+        <div><dt>완성 디지털 상품</dt><dd>35<small>종</small></dd></div>
         <div><dt>크몽 판매중</dt><dd>1<small>종</small></dd></div>
         <div><dt>크몽 승인 대기</dt><dd>9<small>종</small></dd></div>
         <div><dt>크몽 임시저장</dt><dd>12<small>종</small></dd></div>
-        <div><dt>Global (EN · JP)</dt><dd>11<small>종</small></dd></div>
+        <div><dt>Global (EN · JP)</dt><dd>13<small>종</small></dd></div>
       </dl>
     </div>
   </section>
+
+  <div class="free-tools">
+    <a href="https://koodonggeol98.github.io/nine-company-calculators/" target="_blank" rel="noopener">
+      <span>
+        <span class="ft-kicker">Free Web Tools · 무료 계산기 3종</span>
+        <span class="ft-title">카페 메뉴 원가·마진 · 1인 사업자 세금 적립 · US 1099 프리랜서 세금 — 무료 웹 계산기 3종</span>
+        <span class="ft-desc">가입·결제 없이 브라우저에서 바로 계산 · 2027년 세율 기준 · 참고용 도구</span>
+      </span>
+      <span class="ft-cta">무료 계산기 열기 <span aria-hidden="true">↗</span></span>
+    </a>
+  </div>
 
   <nav class="section-nav" aria-label="카테고리 바로가기">
     <div class="section-nav-inner">
@@ -292,7 +319,8 @@ a.card:hover .card-cta{color:var(--gold-soft);border-bottom-color:var(--gold);}
       <a href="#kmong-pending">크몽 승인 대기 <b>9</b></a>
       <a href="#kmong-upcoming">임시저장 <b>12</b></a>
       <a href="#line-stickers">JP · LINE 스티커 <b>2</b></a>
-      <a href="#global-preview">해외 판매 <b>11</b></a>
+      <a href="#global-preview">해외 판매 <b>13</b></a>
+      <a class="is-ext" href="https://koodonggeol98.github.io/nine-company-calculators/" target="_blank" rel="noopener">무료 계산기 <b>3</b> <span aria-hidden="true">↗</span></a>
     </div>
   </nav>
 
@@ -722,18 +750,18 @@ a.card:hover .card-cta{color:var(--gold-soft);border-bottom-color:var(--gold);}
     <header class="section-head">
       <p class="section-kicker"><span>05</span> Global · English</p>
       <div class="section-title-row">
-        <h2 id="h-global">해외 판매 <em>11종</em></h2>
-        <span class="status-pill is-live"><i aria-hidden="true"></i>Gumroad 7종 LIVE</span>
+        <h2 id="h-global">해외 판매 <em>13종</em></h2>
+        <span class="status-pill is-live"><i aria-hidden="true"></i>Gumroad 9종 LIVE</span>
         <span class="status-pill is-muted"><i aria-hidden="true"></i>Etsy · KDP 2종 준비</span>
       </div>
-      <p class="section-desc">영문 상품 9종 중 <strong>Gumroad 7종은 지금 판매 중</strong>($9)입니다. <strong>Etsy 1종</strong>은 곧 오픈($9), <strong>Amazon KDP 1종</strong>은 출간 준비($9.99)입니다. 아래 English Catalog 버튼으로 영문 카탈로그에서 구매 링크를 확인할 수 있습니다. 일본 LINE 스티커 2종은 위 04 섹션에 정리했습니다.</p>
+      <p class="section-desc">영문 상품 11종 중 <strong>Gumroad 9종은 지금 판매 중</strong>($9 단품 8종 + $29 올인원 번들)입니다. <strong>Etsy 1종</strong>은 곧 오픈($9), <strong>Amazon KDP 1종</strong>은 출간 준비($9.99)입니다. 아래 English Catalog 버튼으로 영문 카탈로그에서 구매 링크를 확인할 수 있습니다. 일본 LINE 스티커 2종은 위 04 섹션에 정리했습니다.</p>
     </header>
 
     <div class="global-list">
       <div class="global-row">
         <span class="g-platform">Gumroad</span>
-        <div class="g-main"><strong>Gumroad 7 (7종 전부 LIVE) · $9</strong><span>30-Day Shorts Script System · Solopreneur Business Excel Kit · 2027 Year-Ahead Tarot &amp; Self-Reflection Workbook · 2027 Automated Budget Tracker · 2027 TimeBlock Goal Planner · 2027 US Freelancer Tax &amp; Expense Tracker · 2027 Social Media Content Calendar &amp; 90-Post Caption Kit (소셜 미디어 콘텐츠 캘린더 · 4탭 · 수식 2,021개(오류 0) · 차트 3개 · 2027년 365일 검증 + 마케팅 시즌 47개 + 완성 캡션 90선)</span></div>
-        <span class="g-status">7종 전부 LIVE</span>
+        <div class="g-main"><strong>Gumroad 9 (9종 전부 LIVE) · $9~$29</strong><span>2027 All-in-One Solopreneur &amp; Creator Business Bundle ($29 · 7종 묶음 · $63 가치 · SAVE 54% · 24개 파일) · 30-Day Shorts Script System · Solopreneur Business Excel Kit · 2027 Year-Ahead Tarot &amp; Self-Reflection Workbook · 2027 Automated Budget Tracker · 2027 TimeBlock Goal Planner · 2027 US Freelancer Tax &amp; Expense Tracker · 2027 Social Media Content Calendar &amp; 90-Post Caption Kit (소셜 미디어 콘텐츠 캘린더 · 4탭 · 수식 2,021개(오류 0) · 차트 3개 · 2027년 365일 검증 + 마케팅 시즌 47개 + 완성 캡션 90선) · 2027 Side Hustle &amp; Small Business Profit Tracker (6탭 · 수식 1,072개(오류 0) · 350+350행 · 12개 KPI 카드 · 차트 3개 · 25% 세금 적립)</span></div>
+        <span class="g-status">9종 전부 LIVE</span>
       </div>
       <div class="global-row">
         <span class="g-platform">Etsy</span>
@@ -762,39 +790,66 @@ a.card:hover .card-cta{color:var(--gold-soft);border-bottom-color:var(--gold);}
     <div class="hero-inner">
       <p class="eyebrow">Global · English Catalog</p>
       <h1 class="hero-title hero-title--serif" id="hero-title-en">Digital kits for solopreneurs <em>&amp; creators.</em></h1>
-      <p class="hero-lead">English-language digital products from NINE COMPANY — Shorts scripts you can film today, automated Excel kits for one-person businesses, a 17-tab budget tracker, a 2027 freelancer tax tracker, a 2027 social media content calendar with a 90-post caption bank and 2027 time-block planners. All seven Gumroad titles are live now; Etsy and Amazon KDP editions are launching next.</p>
+      <p class="hero-lead">English-language digital products from NINE COMPANY — Shorts scripts you can film today, automated Excel kits for one-person businesses, a 17-tab budget tracker, a 2027 freelancer tax tracker, a 2027 social media content calendar with a 90-post caption bank, 2027 time-block planners and a 6-tab side hustle profit tracker — plus the 2027 All-in-One Bundle that puts 7 products in one ZIP for $29. All nine Gumroad titles are live now; Etsy and Amazon KDP editions are launching next.</p>
       <div class="hero-actions">
         <button class="btn btn-gold" type="button" data-lang-btn="ko"><span class="arrow" aria-hidden="true">←</span> 한국어 카탈로그 보기 (KR)</button>
+        <a class="btn btn-ghost" href="https://koodonggeol98.github.io/nine-company-calculators/" target="_blank" rel="noopener">Free calculators (3) <span class="arrow" aria-hidden="true">↗</span></a>
       </div>
       <dl class="hero-stats">
-        <div><dt>Digital products</dt><dd>9<small>titles</small></dd></div>
-        <div><dt>Gumroad</dt><dd>7<small>titles</small></dd></div>
+        <div><dt>Digital products</dt><dd>11<small>titles</small></dd></div>
+        <div><dt>Gumroad</dt><dd>9<small>titles</small></dd></div>
         <div><dt>Etsy</dt><dd>1<small>title</small></dd></div>
         <div><dt>Amazon KDP</dt><dd>1<small>title</small></dd></div>
       </dl>
     </div>
   </section>
 
+  <div class="free-tools">
+    <a href="https://koodonggeol98.github.io/nine-company-calculators/" target="_blank" rel="noopener">
+      <span>
+        <span class="ft-kicker">Free Web Tools · 3 Calculators</span>
+        <span class="ft-title">Cafe menu cost &amp; margin · Korean freelancer tax reserve · US 1099 freelancer tax — 3 free browser calculators</span>
+        <span class="ft-desc">No sign-up, no payment. Reference tools only — not tax advice.</span>
+      </span>
+      <span class="ft-cta">Open free calculators <span aria-hidden="true">↗</span></span>
+    </a>
+  </div>
+
   <nav class="section-nav" aria-label="Jump to a section">
     <div class="section-nav-inner">
-      <a href="#gumroad">Gumroad <b>7</b></a>
+      <a href="#gumroad">Gumroad <b>9</b></a>
       <a href="#etsy">Etsy <b>1</b></a>
       <a href="#kdp">Amazon KDP <b>1</b></a>
+      <a class="is-ext" href="https://koodonggeol98.github.io/nine-company-calculators/" target="_blank" rel="noopener">Free calculators <b>3</b> <span aria-hidden="true">↗</span></a>
     </div>
   </nav>
 
-  <!-- EN 01. Gumroad 7종 -->
+  <!-- EN 01. Gumroad 9종 -->
   <section class="catalog-section" id="gumroad" aria-labelledby="h-gumroad">
     <header class="section-head">
       <p class="section-kicker"><span>01</span> Gumroad · English</p>
       <div class="section-title-row">
-        <h2 id="h-gumroad">Gumroad <em>7 titles</em></h2>
-        <span class="status-pill is-live"><i aria-hidden="true"></i>7 LIVE</span>
+        <h2 id="h-gumroad">Gumroad <em>9 titles</em></h2>
+        <span class="status-pill is-live"><i aria-hidden="true"></i>9 LIVE</span>
       </div>
-      <p class="section-desc">Seven English-language products on Gumroad at a <strong>$9 launch price</strong> — all seven are live now. Click any card to open its Gumroad page.</p>
+      <p class="section-desc">Nine English-language products on Gumroad — eight singles at a <strong>$9 launch price</strong> and the <strong>$29 All-in-One Bundle</strong> (7 products, $63 value, SAVE 54%). All nine are live now. Click any card to open its Gumroad page.</p>
     </header>
 
     <div class="grid">
+
+      <a class="card card-featured" href="https://koodonggeol.gumroad.com/l/2027-all-in-one-business-bundle" target="_blank" rel="noopener">
+        <div class="card-media"><img src="assets/img/en-bundle-2027.webp" width="960" height="540" alt="2027 All-in-One Business Bundle cover — 7 products in one ZIP, $63 value for $29 (save $34, 54%), 24 files, 7 Excel workbooks, PDF + Excel, USD, no macros" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-live"><i aria-hidden="true"></i>LIVE</span><span class="card-id">Gumroad · 2027 Bundle</span></div>
+          <h3 class="card-title">2027 All-in-One Solopreneur &amp; Creator Business Bundle</h3>
+          <p class="card-desc">All seven 2027 NINE COMPANY products in one ZIP — 30-Day Shorts Script System, Solopreneur Business Excel Kit (4 workbooks), 2027 Tarot &amp; Self-Reflection Workbook, 2027 Automated Budget Tracker, 2027 TimeBlock Goal Planner, 2027 US Freelancer Tax &amp; Expense Tracker and the 2027 Social Media Content Calendar &amp; 90-Post Caption Kit — plus a 2-page Start Here bundle guide. 24 product files (26 files in total), 7 Excel workbooks, 5,442 tested formulas, no macros.</p>
+          <ul class="chips"><li>7 products · 24 files</li><li>7 Excel workbooks</li><li>5,442 formulas · 0 errors</li><li>SAVE 54% · $34 off</li><li>7 PDFs · 8 TXT · 2 CSV</li><li>2-page bundle guide</li><li>USD ($)</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">Bundle · $63 value</span><span class="price-main">$29</span></span>
+            <span class="card-cta">Buy on Gumroad <span aria-hidden="true">↗</span><span class="sr-only"> (opens in new tab)</span></span>
+          </div>
+        </div>
+      </a>
 
       <a class="card" href="https://koodonggeol.gumroad.com/l/30-day-shorts-script-system" target="_blank" rel="noopener">
         <div class="card-media"><img src="assets/img/en-gumroad-shorts.webp" width="960" height="540" alt="30-Day Shorts Script System cover — 30 scripts, 151 subtitle cuts, 60 hooks, 79-page US Letter PDF" loading="lazy" decoding="async"></div>
@@ -887,6 +942,20 @@ a.card:hover .card-cta{color:var(--gold-soft);border-bottom-color:var(--gold);}
           <h3 class="card-title">2027 Social Media Content Calendar &amp; 90-Post Caption Kit</h3>
           <p class="card-desc">A 4-tab USD Excel content calendar for 2027 — 365 dated daily post slots with real weekdays, 12 monthly goals and themes, a live dashboard with 3 charts, and a 90-post caption bank (5 pillars × 18) with hook, caption, CTA and hashtags. Pick a Caption # and the hook fills in automatically. No macros.</p>
           <ul class="chips"><li>4 tabs</li><li>2,021 formulas · 0 errors</li><li>365 daily slots</li><li>90 caption templates</li><li>47 marketing moments</li><li>3 charts</li><li>USD ($)</li></ul>
+          <div class="card-foot">
+            <span class="price"><span class="price-label">Launch price</span><span class="price-main">$9</span></span>
+            <span class="card-cta">Buy on Gumroad <span aria-hidden="true">↗</span><span class="sr-only"> (opens in new tab)</span></span>
+          </div>
+        </div>
+      </a>
+
+      <a class="card" href="https://koodonggeol.gumroad.com/l/2027-side-hustle-profit-tracker" target="_blank" rel="noopener">
+        <div class="card-media"><img src="assets/img/en-sidehustle-2027.webp" width="960" height="540" alt="2027 Side Hustle and Small Business Profit Tracker cover — 6-tab USD Excel workbook with 350 income rows, 350 expense rows, a 12-month P&L with a 25% tax reserve, a break-even calculator and a live dashboard with 12 KPI cards and 3 charts" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <div class="card-tags"><span class="status-pill is-live"><i aria-hidden="true"></i>LIVE</span><span class="card-id">Gumroad · 2027 Profit</span></div>
+          <h3 class="card-title">2027 Side Hustle &amp; Small Business Profit Tracker</h3>
+          <p class="card-desc">A 6-tab USD Excel tracker for freelancers, side hustlers and small businesses — 350 income &amp; invoice rows and 350 expense rows feed an automatic 12-month P&amp;L with a 25% tax reserve and after-tax profit, monthly revenue goals, a fixed-vs-variable break-even calculator and a live dashboard (12 KPI cards, 3 charts). No macros. Record-keeping tool only — not tax or accounting advice.</p>
+          <ul class="chips"><li>6 tabs</li><li>1,072 formulas · 0 errors</li><li>350 income + 350 expense rows</li><li>25% tax reserve</li><li>12 KPI cards · 3 charts</li><li>USD ($)</li></ul>
           <div class="card-foot">
             <span class="price"><span class="price-label">Launch price</span><span class="price-main">$9</span></span>
             <span class="card-cta">Buy on Gumroad <span aria-hidden="true">↗</span><span class="sr-only"> (opens in new tab)</span></span>
@@ -987,7 +1056,7 @@ a.card:hover .card-cta{color:var(--gold-soft);border-bottom-color:var(--gold);}
       </ul>
       <p class="footer-copy">
         <span>© 2026 NINE COMPANY. All rights reserved.</span>
-        <span><a href="https://kmong.com/@NineCompany" target="_blank" rel="noopener">크몽 @NineCompany ↗</a></span>
+        <span><a href="https://kmong.com/@NineCompany" target="_blank" rel="noopener">크몽 @NineCompany ↗</a> · <a href="https://koodonggeol98.github.io/nine-company-calculators/" target="_blank" rel="noopener">무료 계산기 3종 ↗</a></span>
       </p>
     </div>
 
@@ -1002,7 +1071,7 @@ a.card:hover .card-cta{color:var(--gold-soft);border-bottom-color:var(--gold);}
       </ul>
       <p class="footer-copy">
         <span>© 2026 NINE COMPANY. All rights reserved.</span>
-        <span><a href="https://kmong.com/@NineCompany" target="_blank" rel="noopener">Kmong @NineCompany ↗</a></span>
+        <span><a href="https://kmong.com/@NineCompany" target="_blank" rel="noopener">Kmong @NineCompany ↗</a> · <a href="https://koodonggeol98.github.io/nine-company-calculators/" target="_blank" rel="noopener">Free calculators ↗</a></span>
       </p>
     </div>
   </div>
